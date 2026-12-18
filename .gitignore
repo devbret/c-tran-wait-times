@@ -6,3 +6,4 @@ calendar_dates.txt
 calendar.txt
 trips.txt
 wait_time_per_stop.csv
+__pycache__/

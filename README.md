@@ -42,7 +42,7 @@ Below are the required software programs and set up steps for using this applica
 
 9. Add the `stops.txt`, `stop_times.txt`, `trips.txt`, `calendar.txt` and `calendar_dates.txt` files to the root of this directory
 
-10. Process the data: `python3 app.py`
+10. Process the data: `python3 -m python`
 
 11. Start an `HTTP` server: `python3 -m http.server`
 
